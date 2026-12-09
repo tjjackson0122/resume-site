@@ -10,7 +10,7 @@ Deployed with [GitHub Pages](https://pages.github.com/) at: [taureanjackson.com]
 - Resume, experience, skills, classes taken, and project highlights
 - Downloadable PDF resume
 - Custom 404 page
-
+- Protected and proxied via Cloudflare
 ---
 
 ## AI Note
